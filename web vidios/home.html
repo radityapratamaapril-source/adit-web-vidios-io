@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interface Vidios</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { darkMode: 'class' }
+</script>
+</head>
+
+<body class="bg-black text-white overflow-x-hidden">
+
+<!-- NAVBAR -->
+<nav class="bg-black/80 backdrop-blur-md fixed w-full z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    
+    <h1 class="font-bold text-xl tracking-wide">Interface Vidios</h1>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex space-x-6">
+      <a href="index.html" class="text-red-500">Home</a>
+      <a href="about.html" class="hover:text-red-400">About</a>
+      <a href="team.html" class="hover:text-red-400">Team</a>
+      <a href="paket.html" class="hover:text-red-400">Paket</a>
+      <a href="kontak.html" class="hover:text-red-400">Kontak</a>
+    </div>
+
+    <!-- Mobile Button -->
+    <button onclick="toggleMenu()" class="md:hidden text-2xl">
+      ☰
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-black text-center space-y-4 py-4">
+      <a href="index.html" class="block">Home</a>
+      <a href="about.html" class="block">About</a>
+      <a href="team.html" class="block">Team</a>
+      <a href="paket.html" class="block">Paket</a>
+      <a href="kontak.html" class="block">Kontak</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="min-h-screen flex items-center justify-center text-center relative px-6 pt-24">
+
+  <!-- Background Gradient -->
+  <div class="absolute inset-0 bg-gradient-to-br from-red-700 via-black to-black opacity-90"></div>
+
+  <div class="relative z-10 animate-fadeIn max-w-3xl">
+    
+    <h1 class="text-3xl sm:text-4xl md:text-6xl font-bold mb-6 leading-tight">
+      Streaming Lebih Mudah <br>
+      <span class="text-red-500">Lebih Terjangkau</span>
+    </h1>
+
+    <p class="text-base sm:text-lg md:text-xl text-gray-300 mb-8">
+      Nikmati Film & Series Berkualitas Tanpa Ribet, Kapan Saja dan Di Mana Saja.
+    </p>
+
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="paket.html"
+        class="bg-red-600 hover:bg-red-700 px-6 py-3 rounded-full font-semibold transition duration-300 shadow-lg hover:scale-105">
+        Lihat Paket
+      </a>
+
+      <a href="about.html"
+        class="border border-white px-6 py-3 rounded-full hover:bg-white hover:text-black transition duration-300">
+        Tentang Kami
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center p-6 bg-black border-t border-gray-800">
+© 2026 Interface Vidios
+</footer>
+
+<script>
+function toggleMenu(){
+  document.getElementById("mobileMenu").classList.toggle("hidden");
+}
+</script>
+
+<style>
+@keyframes fadeIn {
+  from {opacity:0; transform:translateY(30px);}
+  to {opacity:1; transform:translateY(0);}
+}
+.animate-fadeIn {
+  animation: fadeIn 1.2s ease-in-out;
+}
+</style>
+
+</body>
+</html>

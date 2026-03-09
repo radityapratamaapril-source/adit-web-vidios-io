@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team - Interface Vidios</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-950 text-white overflow-x-hidden">
+
+<!-- NAVBAR -->
+<nav class="bg-black/80 backdrop-blur-md fixed w-full z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    
+    <h1 class="text-xl font-bold text-red-500">Interface Vidios</h1>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex space-x-6">
+      <a href="index.html" class="hover:text-red-500">Home</a>
+      <a href="about.html" class="hover:text-red-500">About</a>
+      <a href="team.html" class="text-red-500">Team</a>
+      <a href="paket.html" class="hover:text-red-500">Paket</a>
+      <a href="kontak.html" class="hover:text-red-500">Kontak</a>
+    </div>
+
+    <!-- Mobile Button -->
+    <button onclick="toggleMenu()" class="md:hidden text-2xl">
+      ☰
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-black text-center space-y-4 py-4">
+      <a href="index.html" class="block">Home</a>
+      <a href="about.html" class="block">About</a>
+      <a href="team.html" class="block text-red-500">Team</a>
+      <a href="paket.html" class="block">Paket</a>
+      <a href="kontak.html" class="block">Kontak</a>
+  </div>
+</nav>
+
+<!-- SECTION -->
+<section class="pt-32 pb-20 px-6">
+
+  <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-red-500">
+    Tim Kami
+  </h2>
+
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 max-w-7xl mx-auto text-center">
+
+    <!-- Member -->
+    <div class="bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-3xl shadow-xl hover:shadow-red-600/40 hover:-translate-y-4 transition duration-500">
+      <img src="leader.png" alt="Muhammad Raditya"
+        class="w-28 h-28 mx-auto rounded-full object-cover mb-6 border-4 border-red-500 shadow-lg">
+      <h3 class="font-bold text-lg">Muhammad Raditya</h3>
+      <p class="text-sm text-gray-400">Founder</p>
+    </div>
+
+    <div class="bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-3xl shadow-xl hover:shadow-red-600/40 hover:-translate-y-4 transition duration-500">
+      <img src="team2.jpg" alt="Rafasyah Mayvern"
+        class="w-28 h-28 mx-auto rounded-full object-cover mb-6 border-4 border-red-500 shadow-lg">
+      <h3 class="font-bold text-lg">Rafasyah Mayvern</h3>
+      <p class="text-sm text-gray-400">Full Stack Developer</p>
+    </div>
+
+    <div class="bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-3xl shadow-xl hover:shadow-red-600/40 hover:-translate-y-4 transition duration-500">
+      <img src="team3.jpg" alt="Hadi Fawas"
+        class="w-28 h-28 mx-auto rounded-full object-cover mb-6 border-4 border-red-500 shadow-lg">
+      <h3 class="font-bold text-lg">Hadi Fawas</h3>
+      <p class="text-sm text-gray-400">Full Stack Developer</p>
+    </div>
+
+    <div class="bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-3xl shadow-xl hover:shadow-red-600/40 hover:-translate-y-4 transition duration-500">
+      <img src="team4.jpg" alt="Aksajreno"
+        class="w-28 h-28 mx-auto rounded-full object-cover mb-6 border-4 border-red-500 shadow-lg">
+      <h3 class="font-bold text-lg">Aksajreno</h3>
+      <p class="text-sm text-gray-400">Marketing</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center p-6 border-t border-gray-800">
+© 2026 Interface Vidios
+</footer>
+
+<script>
+function toggleMenu(){
+  document.getElementById("mobileMenu").classList.toggle("hidden");
+}
+</script>
+
+</body>
+</html>

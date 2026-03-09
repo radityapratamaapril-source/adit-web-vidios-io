@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paket - Interface Vidios</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-950 text-white overflow-x-hidden">
+
+<!-- NAVBAR -->
+<nav class="bg-black/80 backdrop-blur-md fixed w-full z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    
+    <h1 class="text-xl font-bold text-red-500">Interface Vidios</h1>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex space-x-6">
+      <a href="index.html" class="hover:text-red-500">Home</a>
+      <a href="about.html" class="hover:text-red-500">About</a>
+      <a href="team.html" class="hover:text-red-500">Team</a>
+      <a href="paket.html" class="text-red-500">Paket</a>
+      <a href="kontak.html" class="hover:text-red-500">Kontak</a>
+    </div>
+
+    <!-- Mobile Button -->
+    <button onclick="toggleMenu()" class="md:hidden text-2xl">
+      ☰
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-black text-center space-y-4 py-4">
+      <a href="index.html" class="block">Home</a>
+      <a href="about.html" class="block">About</a>
+      <a href="team.html" class="block">Team</a>
+      <a href="paket.html" class="block text-red-500">Paket</a>
+      <a href="kontak.html" class="block">Kontak</a>
+  </div>
+</nav>
+
+<!-- SECTION -->
+<section class="pt-32 pb-20 px-6">
+
+  <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-red-500">
+    Paket Harga
+  </h2>
+
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+
+    <!-- GRATIS -->
+    <div class="bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-3xl shadow-xl hover:shadow-red-600/40 hover:-translate-y-3 transition duration-500">
+      <h3 class="text-2xl font-bold mb-4">Gratis</h3>
+      <ul class="space-y-2 text-gray-300 mb-6">
+        <li>✔ Nonton terbatas</li>
+        <li>✔ Ada iklan</li>
+        <li>✔ Kualitas standar</li>
+      </ul>
+      <p class="text-2xl font-bold text-red-500 mb-6">Rp 0 / bulan</p>
+      <button class="w-full bg-gray-700 hover:bg-gray-600 py-3 rounded-full transition">
+        Pilih Paket
+      </button>
+    </div>
+
+    <!-- BASIC -->
+    <div class="bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-3xl shadow-xl hover:shadow-red-600/40 hover:-translate-y-3 transition duration-500">
+      <h3 class="text-2xl font-bold mb-4">Basic</h3>
+      <ul class="space-y-2 text-gray-300 mb-6">
+        <li>✔ Semua film</li>
+        <li>✔ Download</li>
+        <li>✔ HD</li>
+      </ul>
+      <p class="text-2xl font-bold text-red-500 mb-6">Rp 29.000 / bulan</p>
+      <button class="w-full bg-red-600 hover:bg-red-700 py-3 rounded-full transition">
+        Pilih Paket
+      </button>
+    </div>
+
+    <!-- PRO (Highlighted) -->
+    <div class="bg-gradient-to-br from-red-700 to-red-900 p-8 rounded-3xl shadow-2xl scale-105 relative">
+      <div class="absolute -top-4 right-6 bg-white text-black text-xs px-3 py-1 rounded-full font-semibold">
+        Paling Populer
+      </div>
+      <h3 class="text-2xl font-bold mb-4">Pro</h3>
+      <ul class="space-y-2 mb-6">
+        <li>✔ Tanpa iklan</li>
+        <li>✔ 4K Ultra HD</li>
+        <li>✔ Konten eksklusif</li>
+      </ul>
+      <p class="text-2xl font-bold mb-6">Rp 59.000 / bulan</p>
+      <button class="w-full bg-white text-black hover:bg-gray-200 py-3 rounded-full transition font-semibold">
+        Pilih Paket
+      </button>
+    </div>
+
+    <!-- VIP -->
+    <div class="bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-3xl shadow-xl hover:shadow-red-600/40 hover:-translate-y-3 transition duration-500">
+      <h3 class="text-2xl font-bold mb-4">VIP</h3>
+      <ul class="space-y-2 text-gray-300 mb-6">
+        <li>✔ 4 Akun</li>
+        <li>✔ Semua fitur</li>
+        <li>✔ Notifikasi film terbaru</li>
+      </ul>
+      <p class="text-2xl font-bold text-red-500 mb-6">Rp 99.000 / bulan</p>
+      <button class="w-full bg-red-600 hover:bg-red-700 py-3 rounded-full transition">
+        Pilih Paket
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center p-6 border-t border-gray-800">
+© 2026 Interface Vidios
+</footer>
+
+<script>
+function toggleMenu(){
+  document.getElementById("mobileMenu").classList.toggle("hidden");
+}
+</script>
+
+</body>
+</html>
